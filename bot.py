@@ -5,7 +5,7 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.filters import CommandStart
 
 # Tokenni Render Environment Variables dan oladi
-TOKEN = os.getenv("9173806330:AAHcM9ochN3FnnlhBJ0Q8YcUv8jIOxxlBEo")
+TOKEN = os.getenv("9173806330:AAFqoifwq_be76wigq81Hw-6JnTdCNrFg8U")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
