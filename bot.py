@@ -1,20 +1,19 @@
+import os
 import asyncio
 import logging
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import CommandStart
 
-# @BotFather dan olingan tokenni shu yerga qo'ying
-TOKEN = "SIZNING_BOT_TOKENINGIZ"
+# Tokenni Render Environment Variables dan oladi
+TOKEN = os.getenv("9173806330:AAHcM9ochN3FnnlhBJ0Q8YcUv8jIOxxlBEo")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
-# /start komandasi bosilganda
 @dp.message(CommandStart())
 async def cmd_start(message: types.Message):
     await message.answer("Assalomu alaykum! Nima yordam beraman?")
 
-# Boshqa har qanday xabar yuborilganda
 @dp.message()
 async def reply_all(message: types.Message):
     await message.answer("Nima yordam beraman?")
